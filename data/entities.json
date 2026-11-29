@@ -145,8 +145,8 @@
     "kind": "project",
     "url": "https://github.com/huggingface/lerobot",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-11-27",
-    "mentions": 28,
+    "last_seen": "2026-11-29",
+    "mentions": 30,
     "extra": ""
   },
   {
@@ -5345,8 +5345,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2611.33141",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
-    "mentions": 2,
+    "last_seen": "2026-11-29",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5355,8 +5355,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2611.33130",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
-    "mentions": 2,
+    "last_seen": "2026-11-29",
+    "mentions": 3,
     "extra": ""
   },
   {
@@ -5365,8 +5365,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2611.32665",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
-    "mentions": 2,
+    "last_seen": "2026-11-29",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5375,8 +5375,8 @@
     "kind": "project",
     "url": "https://github.com/real2worlds2real/real2worlds2real",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27",
-    "mentions": 2,
+    "last_seen": "2026-11-29",
+    "mentions": 4,
     "extra": ""
   },
   {

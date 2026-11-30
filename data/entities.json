@@ -5458,5 +5458,25 @@
     "last_seen": "2026-11-28",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "hly000/gr00t-bonsai",
+    "label": "hly000/gr00t-bonsai",
+    "kind": "project",
+    "url": "https://github.com/hly000/gr00t-bonsai",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "kaname-madoka18/MobileRUA",
+    "label": "kaname-madoka18/MobileRUA",
+    "kind": "project",
+    "url": "https://github.com/kaname-madoka18/MobileRUA",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "mentions": 2,
+    "extra": ""
   }
 ]

@@ -5478,5 +5478,25 @@
     "last_seen": "2026-11-30",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "duort-project/duort",
+    "label": "duort-project/duort",
+    "kind": "project",
+    "url": "https://github.com/duort-project/duort",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "suibianba12138/dual-g1-cooperative-transport",
+    "label": "suibianba12138/dual-g1-cooperative-transport",
+    "kind": "project",
+    "url": "https://github.com/suibianba12138/dual-g1-cooperative-transport",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "mentions": 2,
+    "extra": ""
   }
 ]

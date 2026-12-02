@@ -5498,5 +5498,55 @@
     "last_seen": "2026-12-01",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "FudanCVL/RoboEscape",
+    "label": "FudanCVL/RoboEscape",
+    "kind": "project",
+    "url": "https://github.com/FudanCVL/RoboEscape",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "may210297/FoMoVLA",
+    "label": "may210297/FoMoVLA",
+    "kind": "project",
+    "url": "https://github.com/may210297/FoMoVLA",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2611.40739",
+    "label": "2611.40739",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2611.40739",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2611.41658",
+    "label": "2611.41658",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2611.41658",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2611.41803",
+    "label": "2611.41803",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2611.41803",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "mentions": 2,
+    "extra": ""
   }
 ]

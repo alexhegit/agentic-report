@@ -5548,5 +5548,55 @@
     "last_seen": "2026-12-02",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "huthvincent/knowing-when-to-yield",
+    "label": "huthvincent/knowing-when-to-yield",
+    "kind": "project",
+    "url": "https://github.com/huthvincent/knowing-when-to-yield",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "FerdinandoConte/so-claus",
+    "label": "FerdinandoConte/so-claus",
+    "kind": "project",
+    "url": "https://github.com/FerdinandoConte/so-claus",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.02446",
+    "label": "2612.02446",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.02446",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.02433",
+    "label": "2612.02433",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.02433",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.01086",
+    "label": "2612.01086",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.01086",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "mentions": 2,
+    "extra": ""
   }
 ]

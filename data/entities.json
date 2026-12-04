@@ -4495,8 +4495,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/vla-hip.c",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-20",
-    "mentions": 23,
+    "last_seen": "2026-12-04",
+    "mentions": 26,
     "extra": ""
   },
   {
@@ -4515,8 +4515,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/microduck_rl_unilab",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-27",
-    "mentions": 20,
+    "last_seen": "2026-12-04",
+    "mentions": 23,
     "extra": ""
   },
   {
@@ -4685,8 +4685,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/tech-blog-pub",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-06",
-    "mentions": 1,
+    "last_seen": "2026-12-04",
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -5405,8 +5405,8 @@
     "kind": "project",
     "url": "https://github.com/Motphys/MotrixLab",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27",
-    "mentions": 1,
+    "last_seen": "2026-12-04",
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -5415,8 +5415,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/so101-agent-harness",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27",
-    "mentions": 2,
+    "last_seen": "2026-12-04",
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -5596,6 +5596,106 @@
     "url": "https://arxiv.org/abs/2612.01086",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "AlayaLab/MeshAxiom",
+    "label": "AlayaLab/MeshAxiom",
+    "kind": "project",
+    "url": "https://github.com/AlayaLab/MeshAxiom",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "Robbyant/lingbot-map-v2",
+    "label": "Robbyant/lingbot-map-v2",
+    "kind": "project",
+    "url": "https://github.com/Robbyant/lingbot-map-v2",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "alexhegit/lingbot-map-v2",
+    "label": "alexhegit/lingbot-map-v2",
+    "kind": "project",
+    "url": "https://github.com/alexhegit/lingbot-map-v2",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "SpikeCalls/FlyDrones",
+    "label": "SpikeCalls/FlyDrones",
+    "kind": "project",
+    "url": "https://github.com/SpikeCalls/FlyDrones",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "AMD-Ecosystem/warp",
+    "label": "AMD-Ecosystem/warp",
+    "kind": "project",
+    "url": "https://github.com/AMD-Ecosystem/warp",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "menloresearch/cyclotron",
+    "label": "menloresearch/cyclotron",
+    "kind": "project",
+    "url": "https://github.com/menloresearch/cyclotron",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "FlappyBob/ImagiDex",
+    "label": "FlappyBob/ImagiDex",
+    "kind": "project",
+    "url": "https://github.com/FlappyBob/ImagiDex",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.04358",
+    "label": "2612.04358",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.04358",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.03019",
+    "label": "2612.03019",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.03019",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.03472",
+    "label": "2612.03472",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.03472",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
     "mentions": 2,
     "extra": ""
   }

@@ -22642,5 +22642,359 @@
     "target": "2612.02446",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "rocPAI-Forge/so101-agent-harness",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "alexhegit/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "Motphys/MotrixLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "rocPAI-Forge/microduck_rl_unilab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "alexhegit/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "alexhegit/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "Motphys/MotrixLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "rocPAI-Forge/microduck_rl_unilab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Robbyant/lingbot-map-v2",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "Motphys/MotrixLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "rocPAI-Forge/microduck_rl_unilab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/microduck_rl_unilab",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/microduck_rl_unilab",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "AMD-Ecosystem/warp",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "AMD-Ecosystem/warp",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "AlayaLab/MeshAxiom",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "FCC",
+    "target": "menloresearch/cyclotron",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "FCC",
+    "target": "2612.03472",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "FCC",
+    "target": "2612.04358",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "FCC",
+    "target": "FlappyBob/ImagiDex",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "FCC",
+    "target": "2612.03019",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "menloresearch/cyclotron",
+    "target": "2612.03472",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "menloresearch/cyclotron",
+    "target": "2612.04358",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "menloresearch/cyclotron",
+    "target": "Agility",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "menloresearch/cyclotron",
+    "target": "FlappyBob/ImagiDex",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "menloresearch/cyclotron",
+    "target": "2612.03019",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.03472",
+    "target": "2612.04358",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.03472",
+    "target": "Agility",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.03472",
+    "target": "FlappyBob/ImagiDex",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.03472",
+    "target": "2612.03019",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.04358",
+    "target": "Agility",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.04358",
+    "target": "FlappyBob/ImagiDex",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.04358",
+    "target": "2612.03019",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Agility",
+    "target": "FlappyBob/ImagiDex",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Agility",
+    "target": "2612.03019",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "FlappyBob/ImagiDex",
+    "target": "2612.03019",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

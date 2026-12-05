@@ -22996,5 +22996,41 @@
     "target": "2612.03019",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "2612.05666",
+    "target": "GTLIDAR/ImitationLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.05666",
+    "target": "2612.04911",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.05666",
+    "target": "2612.06289",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "GTLIDAR/ImitationLab",
+    "target": "2612.04911",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "GTLIDAR/ImitationLab",
+    "target": "2612.06289",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.04911",
+    "target": "2612.06289",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

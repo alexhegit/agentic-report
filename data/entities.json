@@ -5698,5 +5698,45 @@
     "last_seen": "2026-12-04",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "GTLIDAR/ImitationLab",
+    "label": "GTLIDAR/ImitationLab",
+    "kind": "project",
+    "url": "https://github.com/GTLIDAR/ImitationLab",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.06289",
+    "label": "2612.06289",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.06289",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.05666",
+    "label": "2612.05666",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.05666",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.04911",
+    "label": "2612.04911",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.04911",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "mentions": 2,
+    "extra": ""
   }
 ]

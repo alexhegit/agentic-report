@@ -5738,5 +5738,45 @@
     "last_seen": "2026-12-05",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "NVlabs/alpamayo2-edge-robotics",
+    "label": "NVlabs/alpamayo2-edge-robotics",
+    "kind": "project",
+    "url": "https://github.com/NVlabs/alpamayo2-edge-robotics",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "NVIDIA/NuRec",
+    "label": "NVIDIA/NuRec",
+    "kind": "project",
+    "url": "https://github.com/NVIDIA/NuRec",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "2611.32445",
+    "label": "2611.32445",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2611.32445",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "2611.33591",
+    "label": "2611.33591",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2611.33591",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "mentions": 1,
+    "extra": ""
   }
 ]

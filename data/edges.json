@@ -23452,5 +23452,23 @@
     "target": "2611.41658",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "starVLA/starVLA",
+    "target": "hku-sail/Pi-RUA",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "starVLA/starVLA",
+    "target": "athithan-elamaran1/smolvla-kr260",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "hku-sail/Pi-RUA",
+    "target": "athithan-elamaran1/smolvla-kr260",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

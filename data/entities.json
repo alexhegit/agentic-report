@@ -495,8 +495,8 @@
     "kind": "project",
     "url": "https://github.com/starVLA/starVLA",
     "first_seen": "2026-08-28",
-    "last_seen": "2026-10-12",
-    "mentions": 2,
+    "last_seen": "2026-12-07",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5777,6 +5777,26 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06",
     "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "hku-sail/Pi-RUA",
+    "label": "hku-sail/Pi-RUA",
+    "kind": "project",
+    "url": "https://github.com/hku-sail/Pi-RUA",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "athithan-elamaran1/smolvla-kr260",
+    "label": "athithan-elamaran1/smolvla-kr260",
+    "kind": "project",
+    "url": "https://github.com/athithan-elamaran1/smolvla-kr260",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "mentions": 2,
     "extra": ""
   }
 ]

@@ -5798,5 +5798,35 @@
     "last_seen": "2026-12-07",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "Luban-Agents/Luban",
+    "label": "Luban-Agents/Luban",
+    "kind": "project",
+    "url": "https://github.com/Luban-Agents/Luban",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "qiayuanl/roto",
+    "label": "qiayuanl/roto",
+    "kind": "project",
+    "url": "https://github.com/qiayuanl/roto",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "Spirit-AI-Tech/spirit-v1.8",
+    "label": "Spirit-AI-Tech/spirit-v1.8",
+    "kind": "project",
+    "url": "https://github.com/Spirit-AI-Tech/spirit-v1.8",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "mentions": 2,
+    "extra": ""
   }
 ]

@@ -5828,5 +5828,55 @@
     "last_seen": "2026-12-08",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "humanoidintelligence/hiTool",
+    "label": "humanoidintelligence/hiTool",
+    "kind": "project",
+    "url": "https://github.com/humanoidintelligence/hiTool",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "Naturalpad-studio/kin-pi",
+    "label": "Naturalpad-studio/kin-pi",
+    "kind": "project",
+    "url": "https://github.com/Naturalpad-studio/kin-pi",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.10340",
+    "label": "2612.10340",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.10340",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.10401",
+    "label": "2612.10401",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.10401",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.10940",
+    "label": "2612.10940",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.10940",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "mentions": 2,
+    "extra": ""
   }
 ]

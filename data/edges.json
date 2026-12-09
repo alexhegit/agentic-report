@@ -23488,5 +23488,65 @@
     "target": "qiayuanl/roto",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "2612.10340",
+    "target": "Naturalpad-studio/kin-pi",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.10340",
+    "target": "humanoidintelligence/hiTool",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.10340",
+    "target": "2612.10940",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.10340",
+    "target": "2612.10401",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Naturalpad-studio/kin-pi",
+    "target": "humanoidintelligence/hiTool",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Naturalpad-studio/kin-pi",
+    "target": "2612.10940",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Naturalpad-studio/kin-pi",
+    "target": "2612.10401",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "humanoidintelligence/hiTool",
+    "target": "2612.10940",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "humanoidintelligence/hiTool",
+    "target": "2612.10401",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.10940",
+    "target": "2612.10401",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

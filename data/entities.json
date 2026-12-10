@@ -5878,5 +5878,55 @@
     "last_seen": "2026-12-09",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "theSleepyPig/Sight-RLT",
+    "label": "theSleepyPig/Sight-RLT",
+    "kind": "project",
+    "url": "https://github.com/theSleepyPig/Sight-RLT",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "onjas-6/mlx-pulse",
+    "label": "onjas-6/mlx-pulse",
+    "kind": "project",
+    "url": "https://github.com/onjas-6/mlx-pulse",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.13645",
+    "label": "2612.13645",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.13645",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.13404",
+    "label": "2612.13404",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.13404",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.12818",
+    "label": "2612.12818",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.12818",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "mentions": 2,
+    "extra": ""
   }
 ]

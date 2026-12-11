@@ -23608,5 +23608,437 @@
     "target": "theSleepyPig/Sight-RLT",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "vllm-project/semantic-router",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "NVIDIA",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "rocPAI-Forge/microduck_rl_unilab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "alexhegit/llm-wiki",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "rocPAI-Forge/so101-simstudio",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "rocPAI-Forge/vla-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "flashrt-project/FlashRT",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "rocPAI-Forge/microduck_rl_tutorial",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/flint-hip.c",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "recursive-oss/rec",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xiaobiaodu/Mobile-4DGS",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/agentic-report",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "Motphys/Uni-SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/minimax-h3-hip.c",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/edenlive-rocm",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "URLab-Sim/UnrealRoboticsLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "alexhegit/h3-spark.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "amd/playbooks",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SpikeCalls/FlyDrones",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "AlayaLab/MeshAxiom",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "Motphys/MotrixLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "alexhegit/llm-wiki",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "alexhegit/CoPJ",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/lingbot-map-v2",
+    "target": "Motphys/Uni-SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "alexhegit/llm-wiki",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "Motphys/MotrixLab",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "alexhegit/CoPJ",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "alexhegit/CoPJ",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/microduck_rl_unilab",
+    "target": "alexhegit/CoPJ",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/llm-wiki",
+    "target": "alexhegit/CoPJ",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/llm-wiki",
+    "target": "SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/llm-wiki",
+    "target": "Motphys/Uni-SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/llm-wiki",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/llm-wiki",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "alexhegit/CoPJ",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/MotrixLab",
+    "target": "Motphys/Uni-SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/CoPJ",
+    "target": "SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/CoPJ",
+    "target": "Motphys/Uni-SuperMimic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/CoPJ",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/CoPJ",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SuperMimic",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "SuperMimic",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/Uni-SuperMimic",
+    "target": "AMD-Ecosystem/warp",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Motphys/Uni-SuperMimic",
+    "target": "Robbyant/lingbot-map-v2",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Helm.ai",
+    "target": "dimensionalOS/dimos",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Helm.ai",
+    "target": "2612.15093",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Helm.ai",
+    "target": "GPU-IQ/physical-ai-benchmarks",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Helm.ai",
+    "target": "2612.15479",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Helm.ai",
+    "target": "2612.15277",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "dimensionalOS/dimos",
+    "target": "2612.15093",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "dimensionalOS/dimos",
+    "target": "GPU-IQ/physical-ai-benchmarks",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "dimensionalOS/dimos",
+    "target": "2612.15479",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "dimensionalOS/dimos",
+    "target": "2612.15277",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.15093",
+    "target": "GPU-IQ/physical-ai-benchmarks",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.15093",
+    "target": "2612.15479",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.15093",
+    "target": "2612.15277",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "GPU-IQ/physical-ai-benchmarks",
+    "target": "2612.15479",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "GPU-IQ/physical-ai-benchmarks",
+    "target": "2612.15277",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.15479",
+    "target": "2612.15277",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

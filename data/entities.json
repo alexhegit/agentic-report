@@ -4145,8 +4145,8 @@
     "kind": "project",
     "url": "https://github.com/Motphys/Uni-SuperMimic",
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-06",
-    "mentions": 5,
+    "last_seen": "2026-12-11",
+    "mentions": 6,
     "extra": ""
   },
   {
@@ -4485,8 +4485,8 @@
     "kind": "project",
     "url": "https://github.com/alexhegit/llm-wiki",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-27",
-    "mentions": 2,
+    "last_seen": "2026-12-11",
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -4515,8 +4515,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/microduck_rl_unilab",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-12-04",
-    "mentions": 23,
+    "last_seen": "2026-12-11",
+    "mentions": 24,
     "extra": ""
   },
   {
@@ -4675,8 +4675,8 @@
     "kind": "project",
     "url": "https://github.com/ROCm/rocm-systems",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-06",
-    "mentions": 2,
+    "last_seen": "2026-12-11",
+    "mentions": 3,
     "extra": ""
   },
   {
@@ -5405,8 +5405,8 @@
     "kind": "project",
     "url": "https://github.com/Motphys/MotrixLab",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-04",
-    "mentions": 5,
+    "last_seen": "2026-12-11",
+    "mentions": 7,
     "extra": ""
   },
   {
@@ -5615,8 +5615,8 @@
     "kind": "project",
     "url": "https://github.com/Robbyant/lingbot-map-v2",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "mentions": 2,
+    "last_seen": "2026-12-11",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5625,8 +5625,8 @@
     "kind": "project",
     "url": "https://github.com/alexhegit/lingbot-map-v2",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "mentions": 1,
+    "last_seen": "2026-12-11",
+    "mentions": 2,
     "extra": ""
   },
   {
@@ -5645,8 +5645,8 @@
     "kind": "project",
     "url": "https://github.com/AMD-Ecosystem/warp",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "mentions": 2,
+    "last_seen": "2026-12-11",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5926,6 +5926,76 @@
     "url": "https://arxiv.org/abs/2612.12818",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "alexhegit/CoPJ",
+    "label": "alexhegit/CoPJ",
+    "kind": "project",
+    "url": "https://github.com/alexhegit/CoPJ",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "rocPAI-Forge/vla-hip",
+    "label": "rocPAI-Forge/vla-hip",
+    "kind": "project",
+    "url": "https://github.com/rocPAI-Forge/vla-hip",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mentions": 3,
+    "extra": ""
+  },
+  {
+    "id": "GPU-IQ/physical-ai-benchmarks",
+    "label": "GPU-IQ/physical-ai-benchmarks",
+    "kind": "project",
+    "url": "https://github.com/GPU-IQ/physical-ai-benchmarks",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "dimensionalOS/dimos",
+    "label": "dimensionalOS/dimos",
+    "kind": "project",
+    "url": "https://github.com/dimensionalOS/dimos",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.15277",
+    "label": "2612.15277",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.15277",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.15093",
+    "label": "2612.15093",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.15093",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.15479",
+    "label": "2612.15479",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.15479",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
     "mentions": 2,
     "extra": ""
   }

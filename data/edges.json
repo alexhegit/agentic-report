@@ -24040,5 +24040,65 @@
     "target": "2612.15277",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "DexForce/EmbodiChain",
+    "target": "Genesis-Embodied-AI/genesis-world",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "DexForce/EmbodiChain",
+    "target": "2612.17132",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "DexForce/EmbodiChain",
+    "target": "2612.17172",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "DexForce/EmbodiChain",
+    "target": "2612.17072",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Genesis-Embodied-AI/genesis-world",
+    "target": "2612.17132",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Genesis-Embodied-AI/genesis-world",
+    "target": "2612.17172",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "Genesis-Embodied-AI/genesis-world",
+    "target": "2612.17072",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.17132",
+    "target": "2612.17172",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.17132",
+    "target": "2612.17072",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.17172",
+    "target": "2612.17072",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

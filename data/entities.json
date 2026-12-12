@@ -1055,8 +1055,8 @@
     "kind": "project",
     "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-11-09",
-    "mentions": 14,
+    "last_seen": "2026-12-12",
+    "mentions": 16,
     "extra": ""
   },
   {
@@ -4355,8 +4355,8 @@
     "kind": "project",
     "url": "https://github.com/DexForce/EmbodiChain",
     "first_seen": "2026-10-31",
-    "last_seen": "2026-11-16",
-    "mentions": 3,
+    "last_seen": "2026-12-12",
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -5996,6 +5996,36 @@
     "url": "https://arxiv.org/abs/2612.15479",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.17172",
+    "label": "2612.17172",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.17172",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.17132",
+    "label": "2612.17132",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.17132",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.17072",
+    "label": "2612.17072",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.17072",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "mentions": 2,
     "extra": ""
   }

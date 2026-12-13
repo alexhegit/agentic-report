@@ -6028,5 +6028,45 @@
     "last_seen": "2026-12-12",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "NVIDIA/halos-safe",
+    "label": "NVIDIA/halos-safe",
+    "kind": "project",
+    "url": "https://github.com/NVIDIA/halos-safe",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "NVlabs/x4val",
+    "label": "NVlabs/x4val",
+    "kind": "project",
+    "url": "https://github.com/NVlabs/x4val",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "NVlabs/sage",
+    "label": "NVlabs/sage",
+    "kind": "project",
+    "url": "https://github.com/NVlabs/sage",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.10550",
+    "label": "2612.10550",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.10550",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "mentions": 1,
+    "extra": ""
   }
 ]

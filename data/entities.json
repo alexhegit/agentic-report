@@ -5955,8 +5955,8 @@
     "kind": "project",
     "url": "https://github.com/GPU-IQ/physical-ai-benchmarks",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "mentions": 2,
+    "last_seen": "2026-12-13",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5975,8 +5975,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2612.15277",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "mentions": 2,
+    "last_seen": "2026-12-13",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -5985,8 +5985,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2612.15093",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "mentions": 2,
+    "last_seen": "2026-12-13",
+    "mentions": 3,
     "extra": ""
   },
   {
@@ -5995,8 +5995,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2612.15479",
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "mentions": 2,
+    "last_seen": "2026-12-13",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -6015,8 +6015,8 @@
     "kind": "paper",
     "url": "https://arxiv.org/abs/2612.17132",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "mentions": 2,
+    "last_seen": "2026-12-13",
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -6036,7 +6036,7 @@
     "url": "https://github.com/NVIDIA/halos-safe",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "mentions": 1,
+    "mentions": 3,
     "extra": ""
   },
   {
@@ -6056,7 +6056,7 @@
     "url": "https://github.com/NVlabs/sage",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "mentions": 2,
+    "mentions": 5,
     "extra": ""
   },
   {
@@ -6066,7 +6066,7 @@
     "url": "https://arxiv.org/abs/2612.10550",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
-    "mentions": 1,
+    "mentions": 2,
     "extra": ""
   }
 ]

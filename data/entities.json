@@ -2675,8 +2675,8 @@
     "kind": "project",
     "url": "https://github.com/RLinf/RLinf",
     "first_seen": "2026-06-20",
-    "last_seen": "2026-10-31",
-    "mentions": 5,
+    "last_seen": "2026-12-15",
+    "mentions": 7,
     "extra": ""
   },
   {
@@ -6066,6 +6066,46 @@
     "url": "https://arxiv.org/abs/2612.10550",
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "StanfordVL/BEHAVIOR-1K",
+    "label": "StanfordVL/BEHAVIOR-1K",
+    "kind": "project",
+    "url": "https://github.com/StanfordVL/BEHAVIOR-1K",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.19034",
+    "label": "2612.19034",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.19034",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.19032",
+    "label": "2612.19032",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.19032",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.18396",
+    "label": "2612.18396",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.18396",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
     "mentions": 2,
     "extra": ""
   }

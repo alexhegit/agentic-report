@@ -4465,8 +4465,8 @@
     "kind": "project",
     "url": "https://github.com/flashrt-project/FlashRT",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-30",
-    "mentions": 6,
+    "last_seen": "2026-12-16",
+    "mentions": 8,
     "extra": ""
   },
   {
@@ -6106,6 +6106,46 @@
     "url": "https://arxiv.org/abs/2612.18396",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-15",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "BoosterRobotics/Isaac-GR00T-booster",
+    "label": "BoosterRobotics/Isaac-GR00T-booster",
+    "kind": "project",
+    "url": "https://github.com/BoosterRobotics/Isaac-GR00T-booster",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.22954",
+    "label": "2612.22954",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.22954",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.22650",
+    "label": "2612.22650",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.22650",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.22644",
+    "label": "2612.22644",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.22644",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
     "mentions": 2,
     "extra": ""
   }

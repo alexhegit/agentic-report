@@ -6148,5 +6148,55 @@
     "last_seen": "2026-12-16",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "WanluSun/EmbodiedSplit",
+    "label": "WanluSun/EmbodiedSplit",
+    "kind": "project",
+    "url": "https://github.com/WanluSun/EmbodiedSplit",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "zenozgd4-ai/GripData",
+    "label": "zenozgd4-ai/GripData",
+    "kind": "project",
+    "url": "https://github.com/zenozgd4-ai/GripData",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.24864",
+    "label": "2612.24864",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.24864",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.24470",
+    "label": "2612.24470",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.24470",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.24678",
+    "label": "2612.24678",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.24678",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "mentions": 2,
+    "extra": ""
   }
 ]

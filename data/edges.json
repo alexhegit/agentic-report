@@ -24454,5 +24454,65 @@
     "target": "Boston Dynamics",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "2612.24470",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24470",
+    "target": "2612.24678",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24470",
+    "target": "WanluSun/EmbodiedSplit",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24470",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24864",
+    "target": "2612.24678",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24864",
+    "target": "WanluSun/EmbodiedSplit",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24864",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24678",
+    "target": "WanluSun/EmbodiedSplit",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24678",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

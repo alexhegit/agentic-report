@@ -24514,5 +24514,65 @@
     "target": "zenozgd4-ai/GripData",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "2612.27229",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "2612.27170",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "2612.27170",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27170",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27170",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27226",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

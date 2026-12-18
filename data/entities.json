@@ -6198,5 +6198,55 @@
     "last_seen": "2026-12-17",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "ZacharyZcR/efferent",
+    "label": "ZacharyZcR/efferent",
+    "kind": "project",
+    "url": "https://github.com/ZacharyZcR/efferent",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "xinyuasong/lampic",
+    "label": "xinyuasong/lampic",
+    "kind": "project",
+    "url": "https://github.com/xinyuasong/lampic",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.27229",
+    "label": "2612.27229",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.27229",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.27226",
+    "label": "2612.27226",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.27226",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.27170",
+    "label": "2612.27170",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.27170",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 2,
+    "extra": ""
   }
 ]

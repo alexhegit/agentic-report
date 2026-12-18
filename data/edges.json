@@ -24574,5 +24574,407 @@
     "target": "xinyuasong/lampic",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "alexhegit/h3-hip.c",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "xkqin/SpatialRT",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "rocPAI-Forge/vla-hip-dev",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "alexhegit/spatialrt-rocm",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "rocPAI-Forge/vla-hip-x100",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "rocPAI-Forge/so101-agent-harness",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/mozi_rl_unilab",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "xkqin/SpatialRT",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "rocPAI-Forge/vla-hip-dev",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "alexhegit/spatialrt-rocm",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "rocPAI-Forge/vla-hip-x100",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/h3-hip.c",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "rocPAI-Forge/tech-blog-pub",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "rocPAI-Forge/vla-hip-dev",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "alexhegit/spatialrt-rocm",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "rocPAI-Forge/vla-hip-x100",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "rocPAI-Forge/so101-agent-harness",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xkqin/SpatialRT",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "rocPAI-Forge/vla-hip-dev",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "alexhegit/spatialrt-rocm",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "rocPAI-Forge/vla-hip-x100",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/tech-blog-pub",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "alexhegit/spatialrt-rocm",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "rocPAI-Forge/vla-hip-x100",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "rocPAI-Forge/so101-agent-harness",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-dev",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "rocPAI-Forge/vla-hip-x100",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "rocPAI-Forge/so101-agent-harness",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "alexhegit/spatialrt-rocm",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-x100",
+    "target": "rocPAI-Forge/so101-agent-harness",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-x100",
+    "target": "rocPAI-Forge/vla-hip",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-x100",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-x100",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-x100",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip-x100",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-agent-harness",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "rocPAI-Forge/so101-robot-agent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/vla-hip",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-robot-agent",
+    "target": "huggingface/lerobot",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-robot-agent",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "rocPAI-Forge/so101-robot-agent",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "huggingface/lerobot",
+    "target": "ROCm/rocm-systems",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "huggingface/lerobot",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ROCm/rocm-systems",
+    "target": "alexhegit/FlyDrones",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

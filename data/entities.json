@@ -145,8 +145,8 @@
     "kind": "project",
     "url": "https://github.com/huggingface/lerobot",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-11-29",
-    "mentions": 30,
+    "last_seen": "2026-12-18",
+    "mentions": 31,
     "extra": ""
   },
   {
@@ -4665,8 +4665,8 @@
     "kind": "project",
     "url": "https://github.com/alexhegit/h3-hip.c",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-27",
-    "mentions": 19,
+    "last_seen": "2026-12-18",
+    "mentions": 21,
     "extra": ""
   },
   {
@@ -4675,8 +4675,8 @@
     "kind": "project",
     "url": "https://github.com/ROCm/rocm-systems",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-11",
-    "mentions": 3,
+    "last_seen": "2026-12-18",
+    "mentions": 4,
     "extra": ""
   },
   {
@@ -4685,8 +4685,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/tech-blog-pub",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-04",
-    "mentions": 5,
+    "last_seen": "2026-12-18",
+    "mentions": 7,
     "extra": ""
   },
   {
@@ -5415,8 +5415,8 @@
     "kind": "project",
     "url": "https://github.com/rocPAI-Forge/so101-agent-harness",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-04",
-    "mentions": 5,
+    "last_seen": "2026-12-18",
+    "mentions": 7,
     "extra": ""
   },
   {
@@ -6244,6 +6244,76 @@
     "label": "2612.27170",
     "kind": "paper",
     "url": "https://arxiv.org/abs/2612.27170",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "xkqin/SpatialRT",
+    "label": "xkqin/SpatialRT",
+    "kind": "project",
+    "url": "https://github.com/xkqin/SpatialRT",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 3,
+    "extra": ""
+  },
+  {
+    "id": "alexhegit/spatialrt-rocm",
+    "label": "alexhegit/spatialrt-rocm",
+    "kind": "project",
+    "url": "https://github.com/alexhegit/spatialrt-rocm",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "alexhegit/FlyDrones",
+    "label": "alexhegit/FlyDrones",
+    "kind": "project",
+    "url": "https://github.com/alexhegit/FlyDrones",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "rocPAI-Forge/vla-hip-x100",
+    "label": "rocPAI-Forge/vla-hip-x100",
+    "kind": "project",
+    "url": "https://github.com/rocPAI-Forge/vla-hip-x100",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "rocPAI-Forge/vla-hip-dev",
+    "label": "rocPAI-Forge/vla-hip-dev",
+    "kind": "project",
+    "url": "https://github.com/rocPAI-Forge/vla-hip-dev",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 3,
+    "extra": ""
+  },
+  {
+    "id": "rocPAI-Forge/so101-robot-agent",
+    "label": "rocPAI-Forge/so101-robot-agent",
+    "kind": "project",
+    "url": "https://github.com/rocPAI-Forge/so101-robot-agent",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "mentions": 1,
+    "extra": ""
+  },
+  {
+    "id": "rocPAI-Forge/mozi_rl_unilab",
+    "label": "rocPAI-Forge/mozi_rl_unilab",
+    "kind": "project",
+    "url": "https://github.com/rocPAI-Forge/mozi_rl_unilab",
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-18",
     "mentions": 2,

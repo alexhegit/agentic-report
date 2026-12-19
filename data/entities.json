@@ -6318,5 +6318,45 @@
     "last_seen": "2026-12-18",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "louisyeung1283/pocket-worldgym",
+    "label": "louisyeung1283/pocket-worldgym",
+    "kind": "project",
+    "url": "https://github.com/louisyeung1283/pocket-worldgym",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.29441",
+    "label": "2612.29441",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.29441",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.29055",
+    "label": "2612.29055",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.29055",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.28870",
+    "label": "2612.28870",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.28870",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "mentions": 2,
+    "extra": ""
   }
 ]

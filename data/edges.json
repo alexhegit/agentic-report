@@ -25012,5 +25012,371 @@
     "target": "2612.28870",
     "relation": "同周期共现 (co-mentioned in same report)",
     "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "WanluSun/EmbodiedSplit",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "BoosterRobotics/Isaac-GR00T-booster",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "2612.27170",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "2612.27229",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "ZacharyZcR/efferent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29055",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "2612.29441",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "BoosterRobotics/Isaac-GR00T-booster",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "2612.27170",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "2612.27229",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "ZacharyZcR/efferent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "WanluSun/EmbodiedSplit",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "xinyuasong/lampic",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "BoosterRobotics/Isaac-GR00T-booster",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "2612.27170",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "2612.27229",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "ZacharyZcR/efferent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.29441",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xinyuasong/lampic",
+    "target": "BoosterRobotics/Isaac-GR00T-booster",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xinyuasong/lampic",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xinyuasong/lampic",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xinyuasong/lampic",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "xinyuasong/lampic",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "2612.27226",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "2612.27170",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "2612.27229",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "ZacharyZcR/efferent",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "BoosterRobotics/Isaac-GR00T-booster",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27226",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27226",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27226",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27226",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27170",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27170",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27170",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27170",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.27229",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "louisyeung1283/pocket-worldgym",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "ZacharyZcR/efferent",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "louisyeung1283/pocket-worldgym",
+    "target": "2612.24864",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "louisyeung1283/pocket-worldgym",
+    "target": "zenozgd4-ai/GripData",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "louisyeung1283/pocket-worldgym",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "2612.24864",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
+  },
+  {
+    "source": "zenozgd4-ai/GripData",
+    "target": "2612.22954",
+    "relation": "同周期共现 (co-mentioned in same report)",
+    "implicit": true
   }
 ]

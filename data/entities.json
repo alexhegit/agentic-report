@@ -6358,5 +6358,25 @@
     "last_seen": "2026-12-19",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "danialhasan/better-mujoco",
+    "label": "danialhasan/better-mujoco",
+    "kind": "project",
+    "url": "https://github.com/danialhasan/better-mujoco",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "NicholaiVogel/kestrel",
+    "label": "NicholaiVogel/kestrel",
+    "kind": "project",
+    "url": "https://github.com/NicholaiVogel/kestrel",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "mentions": 2,
+    "extra": ""
   }
 ]

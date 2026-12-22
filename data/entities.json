@@ -6378,5 +6378,45 @@
     "last_seen": "2026-12-21",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "Eaglewzw/roll-jepa-rebot-rs",
+    "label": "Eaglewzw/roll-jepa-rebot-rs",
+    "kind": "project",
+    "url": "https://github.com/Eaglewzw/roll-jepa-rebot-rs",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.31359",
+    "label": "2612.31359",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.31359",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.31345",
+    "label": "2612.31345",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.31345",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.30343",
+    "label": "2612.30343",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.30343",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "mentions": 2,
+    "extra": ""
   }
 ]

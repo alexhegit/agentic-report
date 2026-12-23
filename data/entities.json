@@ -6418,5 +6418,55 @@
     "last_seen": "2026-12-22",
     "mentions": 2,
     "extra": ""
+  },
+  {
+    "id": "slotworld/slotworld",
+    "label": "slotworld/slotworld",
+    "kind": "project",
+    "url": "https://github.com/slotworld/slotworld",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "amazon-far/holosoma",
+    "label": "amazon-far/holosoma",
+    "kind": "project",
+    "url": "https://github.com/amazon-far/holosoma",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.35514",
+    "label": "2612.35514",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.35514",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.35449",
+    "label": "2612.35449",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.35449",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "mentions": 2,
+    "extra": ""
+  },
+  {
+    "id": "2612.35034",
+    "label": "2612.35034",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.35034",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "mentions": 2,
+    "extra": ""
   }
 ]
